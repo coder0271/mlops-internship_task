@@ -1,0 +1,13 @@
+2026-03-27T21:45:24 | INFO     | ============================================================
+2026-03-27T21:45:24 | INFO     | Job start â€” 2026-03-27T21:45:24.916159+00:00
+2026-03-27T21:45:24 | INFO     | Args: input=data.csv, config=config.yaml, output=metrics.json, log_file=run.log
+2026-03-27T21:45:24 | INFO     | Config loaded and validated â€” seed=42, window=5, version=v1
+2026-03-27T21:45:24 | INFO     | Random seed set to 42.
+2026-03-27T21:45:24 | INFO     | Rows loaded â€” 10000 rows, 7 columns.
+2026-03-27T21:45:24 | INFO     | Computing rolling mean â€” window=5, warmup rows excluded: 4.
+2026-03-27T21:45:24 | INFO     | Generating binary signal â€” 1 if close > rolling_mean, else 0.
+2026-03-27T21:45:24 | INFO     | Signal generation complete â€” valid: 9996, warmup NaN: 4, signal_rate: 0.4991
+2026-03-27T21:45:24 | INFO     | Metrics summary â€” rows_processed=10000, signal_rate=0.4991, latency_ms=28
+2026-03-27T21:45:24 | INFO     | Metrics written to: metrics.json
+2026-03-27T21:45:24 | INFO     | Job end â€” status=success
+2026-03-27T21:45:24 | INFO     | ============================================================
